@@ -85,4 +85,10 @@ I'm always open to collaborating on interesting projects, learning together, and
   <img src="https://raw.githubusercontent.com/Basheer-io/Basheer-io/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
 </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Basheer-io/Basheer-io/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/Basheer-io/Basheer-io/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+</p>
 <!-- cool-readme:end -->
