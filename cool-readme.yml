@@ -7,3 +7,4 @@ look:
   style: floating
   color: purple
   background: none
+show: [summary, languages, contributions, weekly, streaks]
