@@ -12,7 +12,7 @@
 </table>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Basheer-io/Basheer-io/main/koi/koi.gif" alt="My koi" width="400" />
+  <img src="https://raw.githubusercontent.com/Basheer-io/Basheer-io/main/koi/koi.gif" alt="Koi swimming in a pixel-art lake" width="400" />
 </div>
 
 ##
