@@ -18,6 +18,12 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Add lake background
+        run: |
+          convert -background none koi/lake.svg -resize 512x512! koi/lake.png
+          convert koi/lake.png koi/koi.png -compose over -composite koi/koi.png
+          convert koi/lake.png \( koi/koi.gif -coalesce \) -compose over -layers composite -loop 0 koi/koi.gif
+
       - name: Commit koi
         run: |
           git config user.name "github-actions[bot]"
