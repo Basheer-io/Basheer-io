@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-labelledby="languages-title languages-desc">
+<title id="languages-title">Top languages</title>
+<desc id="languages-desc">HTML 40.0%, C# 20.0%, C++ 20.0%, Shell 20.0%</desc>
+<style>
+.card{fill:#f6f8fa;stroke:#d1d9e0;stroke-width:1}
+.heading{font-family:system-ui, -apple-system, Segoe UI, sans-serif;font-size:16px;font-weight:700;fill:#1f2328}
+.value{font-family:system-ui, -apple-system, Segoe UI, sans-serif;font-size:26px;font-weight:700;fill:#0969da}
+.label{font-family:system-ui, -apple-system, Segoe UI, sans-serif;font-size:12px;font-weight:400;fill:#59636e}
+.row{font-family:system-ui, -apple-system, Segoe UI, sans-serif;font-size:13px;font-weight:400;fill:#1f2328}
+.pct{font-family:ui-monospace, SFMono-Regular, Menlo, monospace;font-size:12px;font-weight:400;fill:#59636e}
+.track{fill:#d1d9e0}
+.bar{fill:#0969da}
+.cell0{fill:#d1d9e0;fill-opacity:.55}
+.cell{fill:#0969da}
+</style>
+<rect x="0.5" y="0.5" width="479" height="179" rx="10" class="card"/>
+<text x="24" y="40" class="heading">Top languages</text>
+<text x="24" y="70" class="row">HTML</text>
+<rect x="150" y="62" width="240" height="8" rx="4" class="track"/>
+<rect x="150" y="62" width="96.0" height="8" rx="4" class="bar" fill-opacity="1"/>
+<text x="456" y="70" text-anchor="end" class="pct">40.0%</text>
+<text x="24" y="94" class="row">C#</text>
+<rect x="150" y="86" width="240" height="8" rx="4" class="track"/>
+<rect x="150" y="86" width="48.0" height="8" rx="4" class="bar" fill-opacity="0.85"/>
+<text x="456" y="94" text-anchor="end" class="pct">20.0%</text>
+<text x="24" y="118" class="row">C++</text>
+<rect x="150" y="110" width="240" height="8" rx="4" class="track"/>
+<rect x="150" y="110" width="48.0" height="8" rx="4" class="bar" fill-opacity="0.7"/>
+<text x="456" y="118" text-anchor="end" class="pct">20.0%</text>
+<text x="24" y="142" class="row">Shell</text>
+<rect x="150" y="134" width="240" height="8" rx="4" class="track"/>
+<rect x="150" y="134" width="48.0" height="8" rx="4" class="bar" fill-opacity="0.55"/>
+<text x="456" y="142" text-anchor="end" class="pct">20.0%</text>
+</svg>
